@@ -5,7 +5,7 @@ function login() {
     const error = document.getElementById("loginError");
 
     // Admin Login
-    if (username === "Raakprincipal" && password === "rasc@1234") {
+    if (username === "Raak" && password === "12345") {
 
         // Save login status
         localStorage.setItem("isLoggedIn", "true");
