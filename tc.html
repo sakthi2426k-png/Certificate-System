@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transfer Certificate</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="images/logo.png">
+
+<div>
+<h2>RAAK Arts & Science College</h2>
+<p>Certificate Management System</p>
+</div>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="certificates.html">Certificates</a>
+<a href="developer.html">Developer</a>
+
+</nav>
+
+</header>
+
+<section class="form-container">
+
+<h1>Transfer Certificate Form</h1>
+
+<form>
+
+<h2>Student Information</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Serial Number</label>
+<input type="text" id="serialNumber"readonly>
+</div>
+
+<div class="form-group">
+<label>Admission Number</label>
+<input type="text" id="admissionNumber">
+</div>
+
+<div class="form-group">
+<label>Student Name</label>
+<input type="text" id="studentName">
+</div>
+
+<div class="form-group">
+<label>Date of Birth</label>
+<input type="date" id="dob">
+</div>
+
+</div>
+
+<hr>
+
+<h2>Parent Details</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Father's Name</label>
+<input type="text" id="fatherName">
+</div>
+
+<div class="form-group">
+<label>Mother's Name</label>
+<input type="text" id="motherName">
+</div>
+
+</div>
+
+<hr>
+
+<h2>Personal Details</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Gender</label>
+
+<select id="gender">
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+<label>Nationality & Religion</label>
+<input type="text" id="nationalityReligion">
+</div>
+
+<div class="form-group">
+<label>Community & Caste</label>
+<input type="text" id="communityCaste">
+</div>
+
+<div class="form-group">
+<label>Date of Admission</label>
+<input type="date" id="dateOfAdmission">
+</div>
+
+</div>
+
+<hr>
+
+<h2>Academic Details</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Course</label>
+<input type="text" id="course">
+</div>
+<div class="from-group">
+    <label>Academic Year</label>
+    <input type="text" id="academicYear"placeholder="2000-2100">
+    
+</div>
+
+<div class="form-group">
+<label>Language</label>
+
+<select>
+
+<option>Tamil</option>
+
+<option>English</option>
+
+<option>French</option>
+
+<option>Hindi</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+<label>Medium</label>
+
+<select>
+
+<option>English</option>
+
+<option>Tamil</option>
+
+</select>
+
+</div>
+
+</div>
+
+<h2>Leaving Details</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Date Left College</label>
+<input type="date" id="dateLeftCollege">
+</div>
+
+<div class="form-group">
+<label>Conduct & Character</label>
+
+<select id="conduct">
+
+<option>Excellent</option>
+
+<option>Very Good</option>
+
+<option>Good</option>
+
+<option>Satisfactory</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>Reason for Leaving</label>
+
+<input type="text" id="reasonForLeaving">
+
+</div>
+
+<hr>
+
+
+<h2>Identification Marks</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Identification Mark 1</label>
+<input type="text" id="identificationMark1">
+</div>
+
+<div class="form-group">
+<label>Identification Mark 2</label>
+<input type="text" id="identificationMark2">
+</div>
+
+</div>
+
+<br>
+<br>
+
+<button type="button" onclick="generateTC()">Generate Certificate</button>
+
+<button type="reset">Reset</button>
+
+</form>
+
+</section>
+<script src="script.js"></script>
+<hr>
+
+<div id="certificatePreview" style="display:none;">
+
+    <h2 align="center">RAAK Arts & Science College</h2>
+
+    <h3 align="center">TRANSFER CERTIFICATE</h3>
+
+    <p><b>Serial Number:</b> <span id="pSerial"></span></p>
+
+    <p><b>Admission Number:</b> <span id="pAdmission"></span></p>
+
+    <p><b>Student Name:</b> <span id="pName"></span></p>
+
+    <p><b>Father Name:</b> <span id="pFather"></span></p>
+
+    <p><b>Mother Name:</b> <span id="pMother"></span></p>
+
+    <p><b>Date of Birth:</b> <span id="pDob"></span></p>
+
+    <p><b>Course:</b> <span id="pCourse"></span></p>
+
+    <p><b>Academic Year:</b> <span id="pYear"></span></p>
+
+    <p><b>Conduct:</b> <span id="pConduct"></span></p>
+
+
+    <p align="right-bottom">Principal</p>
+
+</div>
+</body>
+</html>

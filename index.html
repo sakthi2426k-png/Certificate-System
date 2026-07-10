@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAAK Certificate Management System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+
+<div class="logo-section">
+
+<img src="images/logo.png" alt="RAAK Logo">
+
+<div>
+<h1><span class="raak-font-header">RAAK</span> ARTS AND SCIENCE COLLEGE</h1>
+<p>Certificate Management System</p>
+</div>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="certificates.html">Certificates</a>
+<a href="developer.html">Developer</a>
+<a href="#" onclick="logout()">Logout</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h2>Welcome to</h2>
+
+<h1><span class="raak-font">RAAK</span> Management System</h1>
+
+<p>
+Generate Transfer, Bonafide, Course Completion and other certificates
+quickly, securely and professionally.
+</p>
+
+<a href="certificates.html" class="btn">
+Generate Certificates
+</a>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About Our College</h2>
+
+<p>
+
+RAAK Arts and Science College is committed to providing quality higher
+education and modern digital services to students. This Certificate
+Management System enables quick, secure and accurate generation of
+official college certificates.
+
+</p>
+
+</section>
+
+<section class="certificate-page">
+
+<h1>Certificate Services</h1>
+
+<div class="card-container">
+
+<div class="card">
+<h2>Transfer Certificate</h2>
+<p>Create and print Transfer Certificates.</p>
+<a href="tc.html" class="btn">Open</a>
+</div>
+
+<div class="card">
+<h2>Bonafide Certificate</h2>
+<p>Create Bonafide Certificates instantly.</p>
+<a href="bonafide-form.html" class="btn">Open</a>
+</div>
+
+<div class="card">
+<h2>Course Completion</h2>
+<p>Generate Course Completion Certificates.</p>
+<a href="course-form.html" class="btn">Open</a>
+</div>
+
+<div class="card">
+<h2>Conduct Certificate</h2>
+<p>Coming Soon...</p>
+<button disabled>Coming Soon</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>Why Choose Our System?</h2>
+
+<p>
+
+✔ Fast Certificate Generation<br><br>
+
+✔ Professional A4 Print Layout<br><br>
+
+✔ Secure Student Data<br><br>
+
+✔ Easy to Use Interface<br><br>
+
+✔ Developed for RAAK Arts & Science College
+
+</p>
+
+</section>
+
+<footer>
+
+<p><strong>RAAK Arts and Science College</strong></p>
+
+<p>
+No.1, Basheer Campus, Porambai Road, Vanur,
+Villupuram District - 605110
+</p>
+
+<p>
+Phone : 0413-2660660 | 99438 59915
+</p>
+
+<p>
+Email : raakartscollege@gmail.com
+</p>
+
+<br>
+
+<p>© 2026 RAAK Arts and Science College</p>
+
+</footer>
+
+<script>
+
+if(localStorage.getItem("isLoggedIn")!=="true"){
+window.location.href="login.html";
+}
+
+function logout(){
+
+localStorage.removeItem("isLoggedIn");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>

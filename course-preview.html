@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Completion Certificate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="toolbar">
+    <button onclick="window.print()">🖨 Print</button>
+    <button onclick="history.back()">⬅ Back</button>
+</div>
+
+<div class="tc-paper">
+
+<div class="certificate-header">
+    <img src="images/header-banner.jpeg" alt="RAAK College Header">
+</div>
+
+<hr>
+
+<div class="top-row">
+    <p><strong>No :</strong> <span id="pCertificateNo"></span></p>
+    <p><strong>Date :</strong> <span id="pIssueDate"></span></p>
+</div>
+
+<div class="tc-title">
+    COURSE COMPLETION CERTIFICATE
+</div>
+<div class="course-body">
+
+<p>
+This is to certify that <strong><span id="pName"></span></strong>,
+S/o / D/o <strong><span id="pFather"></span></strong>,
+has successfully completed the course
+<strong><span id="pCourse"></span></strong>
+at <strong>RAAK Arts & Science College</strong> during the Academic Year
+<strong><span id="pAcademicYear"></span></strong>.
+</p>
+
+<br>
+
+<p>
+The student has successfully completed the programme on
+<strong><span id="pCompletionDate"></span></strong>
+with the result of
+<strong><span id="pResult"></span></strong>.
+</p>
+
+<p>
+This certificate is issued on the request of the student for official purposes.
+</p>
+
+
+<div class="bonafide-footer">
+    <strong>PRINCIPAL</strong>
+</div>
+</div>
+
+<script>
+
+document.getElementById("pCertificateNo").textContent =
+localStorage.getItem("certificateNo") || "";
+
+const issueDate = localStorage.getItem("issueDate");
+if (issueDate) {
+    document.getElementById("pIssueDate").textContent =
+        new Date(issueDate).toLocaleDateString("en-GB");
+}
+
+document.getElementById("pName").textContent =
+localStorage.getItem("studentName") || "";
+
+document.getElementById("pFather").textContent =
+localStorage.getItem("fatherName") || "";
+
+document.getElementById("pCourse").textContent =
+localStorage.getItem("course") || "";
+
+document.getElementById("pAcademicYear").textContent =
+localStorage.getItem("academicYear") || "";
+
+const completionDate = localStorage.getItem("completionDate");
+if (completionDate) {
+    document.getElementById("pCompletionDate").textContent =
+        new Date(completionDate).toLocaleDateString("en-GB");
+}
+
+document.getElementById("pResult").textContent =
+localStorage.getItem("result") || "";
+
+</script>
+
+</body>
+</html>

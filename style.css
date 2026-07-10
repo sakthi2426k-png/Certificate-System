@@ -1,0 +1,1076 @@
+@font-face {
+    font-family: "RAAKFont";
+    src: url("fonts/RAAKFont.ttf.ttf") format("truetype");
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("images/college-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:64px;
+    font-weight:bold;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e68900;
+}
+
+.about{
+    padding:60px;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:20px;
+    color:#0d47a1;
+}
+
+.about p{
+    font-size:18px;
+    line-height:30px;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+}
+
+.logo h2{
+    color:white;
+}
+
+.logo p{
+    font-size:14px;
+    color:#ddd;
+}
+
+header{
+    position: 20px 50px;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.hero{
+    padding-top:120px;
+}
+button{
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+.certificate-page{
+    padding:140px 50px 50px;
+    background:#f4f7fb;
+    min-height:100vh;
+}
+
+.certificate-page h1{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#0d47a1;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:20px;
+}
+
+.card button{
+    width:100%;
+}
+.form-container{
+
+width:90%;
+max-width:1200px;
+
+margin:120px auto 40px;
+
+
+background:#fff;
+
+padding:40px;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.form-container h1{
+
+text-align:center;
+
+color:#0d47a1;
+
+margin-bottom:30px;
+
+}
+
+form h2{
+
+margin-top:25px;
+
+color:#1565c0;
+
+}
+
+form input,
+
+form select{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+border:1px solid #ccc;
+
+border-radius:8px;
+
+font-size:16px;
+
+}
+
+form button{
+
+padding:12px 30px;
+
+margin-right:10px;
+
+border:none;
+
+border-radius:8px;
+
+background:#1565c0;
+
+color:white;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+form button:hover{
+
+background:#0d47a1;
+
+}
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    font-weight:bold;
+    margin-bottom:6px;
+    color:#0d47a1;
+}
+#certificatePreview{
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    padding: 20mm;
+    background: white;
+    color: black;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+    border: 1px solid #000;
+}
+
+@media print{
+    body{
+        margin:0;
+        background:white;
+    }
+
+    #certificatePreview{
+        width:210mm;
+        min-height:297mm;
+        border:none;
+        margin:0;
+        padding:20mm;
+    }
+}
+.tc-header{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    border-bottom:2px solid black;
+    padding-bottom:10px;
+}
+
+.logo img{
+    width:100px;
+    height:100px;
+}
+
+.college-details{
+    flex:1;
+    text-align:center;
+}
+
+.college-details h1{
+    margin:0;
+    font-size:44px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.college-details h1 span{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.college-details h3{
+    margin:2px;
+    font-size:18px;
+}
+
+.college-details p{
+    margin:2px;
+    font-size:14px;
+}
+
+.college-details h2{
+    margin-top:6px;
+    font-size:18px;
+}
+
+.tc-title{
+    width:300px;
+    margin:15px auto;
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:10px;
+    border-radius:6px;
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+.tc-paper{
+    width:210mm;
+    min-height:297mm;
+    margin:10mm auto;
+    padding:15mm;
+    background:#fff;
+    border:1px solid #000;
+    box-sizing:border-box;
+    font-family:"Times New Roman", serif;
+}
+
+.tc-header{
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+    border-bottom:2px solid #000;
+    padding-bottom:8px;
+}
+
+.tc-logo{
+    width:95px;
+}
+
+.tc-logo img{
+    width:90px;
+    height:90px;
+}
+
+.tc-college{
+    flex:1;
+    text-align:center;
+}
+
+.tc-college h1{
+    font-family:"RAAKFont",serif;
+    margin:0;
+    font-size:44px;
+    font-weight:900;
+    letter-spacing:3px;
+}
+
+.tc-college h2{
+    margin:0;
+    font-size:22px;
+    font-weight:700;
+}
+
+.tc-college p{
+    margin:2px 0;
+    font-size:12px;
+    line-height:1.2;
+}
+
+.tc-college h3{
+    margin-top:5px;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.tc-title{
+    width:360px;
+    margin:18px auto;
+    background:#444;
+    color:#fff;
+    text-align:center;
+    padding:8px;
+    font-size:22px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+.certificate-page{
+    text-align:center;
+    padding:50px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:280px;
+    padding:30px;
+    background:#ffffff;
+    border-radius:12px;
+    text-decoration:none;
+    color:#222;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+.card button,
+.card .btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    background:#004a99;
+    color:white;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+.card button:disabled{
+    background:gray;
+    cursor:not-allowed;
+}
+.print-area{
+    text-align:right;
+    margin:20px;
+}
+
+.print-area button{
+    background:#004a99;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.print-area button:hover{
+    background:#003366;
+}
+@media print{
+
+header,
+nav,
+.print-area{
+    display:none;
+}
+
+body{
+    background:white;
+}
+
+.tc-paper{
+    width:210mm;
+    min-height:297mm;
+    margin:0;
+    border:none;
+    box-shadow:none;
+}
+
+}
+.toolbar{
+    width:210mm;
+    margin:20px auto;
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+}
+
+.toolbar button{
+    background:#004a99;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.toolbar button:hover{
+    background:#003366;
+}
+@page{
+    size:A4;
+    margin:10mm;
+}
+.top-row{
+    display:flex;
+    justify-content:space-between;
+    margin: 18px 0 15px;
+    margin-bottom:20px;
+    font-size:17px;
+    font-weight:bold;
+}
+.tc-paper{
+    width:190mm;
+    height:227mm;
+    margin:0 auto;
+    background:#fff;
+    padding:10mm;
+    border:1px solid #000;
+    box-sizing:border-box;
+    overflow:hidden;
+}
+
+.tc-header{
+    display:flex;
+    align-items:center;
+    border-bottom:2px solid black;
+    padding-bottom:10px;
+}
+
+.tc-logo img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+    
+}
+.tc-logo{
+    width: 120px;
+    text-align: center;
+}
+
+.tc-college{
+    flex:1;
+    text-align:center;
+}
+
+.tc-college h1{
+    margin:0;
+    font-size:64px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.tc-college h2{
+    margin:0;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.tc-college p{
+    margin:3px 0;
+    font-size:13px;
+}
+
+.tc-college h3{
+    margin-top:6px;
+    font-size:15px;
+}
+
+.tc-title{
+    margin:18px auto;
+    width:360px;
+    background:#4a4a73;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-size:22px;
+    font-weight:bold;
+    border-radius:5px;
+    letter-spacing:1px;
+}
+.top-row{
+    display:flex;
+    justify-content:space-between;
+    margin:25px 0;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.tc-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.tc-table td{
+    padding:14px 5px;
+    font-size:20px;
+    vertical-align:top;
+}
+
+.tc-table td:first-child{
+    width:52%;
+}
+.field{
+    display:flex;
+    margin:15px 0;
+    font-size:18px;
+}
+
+.label{
+    width:50%;
+    font-weight:bold;
+}
+
+.value{
+    width:50%;
+    border-bottom:1px solid black;
+    padding-left:10px;
+}
+.tc-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-top:25px;
+    font-size:18px;
+}
+
+.tc-footer strong{
+    font-size:20px;
+}
+.field-row{
+    display:flex;
+    align-items:flex-start;
+    margin:8px 0;
+    line-height:1.5;
+}
+
+.label{
+    width:48%;
+    font-size:17px;
+    font-weight:bold;
+}
+
+.value{
+    flex: 1;
+    width:52%;
+    border-bottom:1px solid #000;
+    padding-left:8px;
+    min-height:24px;
+    font-size:17px;
+}
+@media print{
+
+@page{
+    size:A4;
+    margin:8mm;
+}
+
+body{
+    background:#fff;
+    margin:0;
+    padding:0;
+}
+
+.toolbar,
+header,
+nav,
+.print-area{
+    display:none;
+}
+
+.tc-paper{
+    width:194mm;
+    min-height:279mm;
+    margin: 20px auto;
+    padding:12mm;
+    border: 3px double #000;
+    box-sizing:border-box;
+    overflow:hidden;
+    box-shadow:0 0 15px
+rgba(0,0,0,0.2);   
+}
+
+}
+
+.tc-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-top:20px;
+}
+
+.issue-date{
+    font-size:17px;
+}
+
+.principal-sign{
+    font-size:18px;
+    font-weight:bold;
+}
+.tc-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-top:25px;
+}
+
+.sign-line{
+    width:180px;
+    border-top:1px solid #000;
+    margin-bottom:8px;
+}
+
+.principal-sign{
+    text-align:center;
+    font-size:18px;
+}
+
+.bonafide-body{
+    margin-top:35px;
+    font-family:"Times New Roman", serif;
+    font-size:22px;
+    line-height:2;
+    text-align:justify;
+    text-indent:60px;
+    color:#000;
+    background:white;
+}
+
+.bonafide-footer{
+    margin-top:100px;
+    text-align:right;
+    font-size:22px;
+    font-weight:bold;
+    background:white;
+}
+.bonafide-body{
+    margin-top:40px;
+    font-family:"Times New Roman", serif;
+    font-size:20px;
+    line-height:2;
+    text-align:justify;
+    text-indent:50px;
+    color:#000;
+}
+
+.bonafide-footer{
+    margin-top:120px;
+    text-align:right;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.tc-paper{
+    width:210mm;
+    min-height:297mm;
+    margin:20px auto;
+    padding:18mm;
+    background:#fff;
+    border:1px solid #000;
+    font-family:"Times New Roman",serif;
+    box-sizing:border-box;
+}
+
+.tc-title{
+    width:100%;
+    background:none;
+    color:#000;
+    padding:0;
+    margin:35px 0;
+    font-size:28px;
+    font-weight:bold;
+    text-align:center;
+    text-decoration:underline;
+    letter-spacing:1px;
+}
+
+.bonafide-body{
+    font-family:"Times New Roman",serif;
+    font-size:24px;
+    line-height:2.2;
+    text-align:justify;
+    text-indent:60px;
+    margin-top:55px;
+}
+
+.bonafide-body p{
+    margin-bottom:30px;
+}
+
+.bonafide-footer{
+    margin-top:140px;
+    display:flex;
+    justify-content:flex-end;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.bonafide-footer strong{
+    font-size:22px;
+}
+
+@media print{
+
+.toolbar{
+display:none;
+}
+
+.tc-paper{
+    width:210mm;
+    min-height:297mm;
+    margin:20px auto;
+    padding:18mm;
+    background:#fff;
+    border:1px solid #000;
+    box-sizing:border-box;
+}
+
+}
+
+.course-body{
+    margin-top:40px;
+    font-family:"Times New Roman", serif;
+    font-size:22px;
+    line-height:2;
+    text-align:justify;
+    text-indent:60px;
+    color:#000;
+}
+
+.course-body p{
+    margin-bottom:25px;
+}
+
+.login-body{
+    background: rgba(255,255,255,0.1);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    width:380px;
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.login-logo{
+    width:110px;
+    margin-bottom:15px;
+}
+
+.login-box h1{
+    color:#0d47a1;
+    margin:0;
+    font-size:42px;
+}
+
+.login-box h2{
+    margin:5px 0;
+    font-size:22px;
+}
+
+.login-box p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    background: rgba(255,255,255,0.1);
+    color: #0ff;
+    background-filter: blur(10px);
+}
+
+.login-box button{
+    width:100%;
+    padding:12px;
+    background:#111;
+    color:#0ff;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    text-shadow: 0 0 5px #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.login-box button:hover{
+    background:#08306b;
+}
+.logo-section{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo-section img{
+width:80px;
+height:80px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 28px;
+background:#7bb6f6;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#003366;
+}
+
+footer p{
+margin:8px 0;
+}
+
+nav a:last-child{
+background:#d32f2f;
+padding:10px 16px;
+border-radius:6px;
+}
+
+nav a:last-child:hover{
+background:#b71c1c;
+color:white;
+}
+.raak-font{
+    font-family:"RAAKFont",serif;
+    font-size:90px;
+    letter-spacing:2px;
+    color: rgb(191, 177, 21);
+}
+.raak-font-header{
+    font-family:"RAAKFont",serif;
+    font-size:50px;
+    letter-spacing:2px;
+    color: rgb(240, 233, 233);
+}
+.developer-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+    background:#f4f6f9;
+}
+
+.developer-card{
+    width:650px;
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.developer-photo{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #003366;
+    margin-bottom:20px;
+}
+
+.developer-card h1{
+    color:#003366;
+}
+
+.developer-card h2{
+    margin-bottom:20px;
+}
+.sakthikannan-font{
+    font-family:"RAAKFont",serif;
+    font-size:50px;
+    letter-spacing:1px;
+    color: rgb(246, 60, 14);
+}
+.raak-font-login{
+    font-family:"RAAKFont",serif;
+    font-size:70px;
+    letter-spacing:2px;
+    color: rgb(17, 19, 19);
+}
+.certificate-header{
+    width:100%;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.certificate-header img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+.tc-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-top:50px;
+}
+
+.candidate-sign{
+    width:40%;
+}
+
+.principal-sign{
+    width:40%;
+    text-align:center;
+    margin: top 10px; 
+}
+
+.sign-line{
+    border-top:1px solid #000;
+    width:220px;
+    margin:10px auto;
+}
+.principal-sign{
+    position:relative;
+    top:-60px;
+}
+.ll{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+    color:#555;
+}

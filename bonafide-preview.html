@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bonafide Certificate</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="toolbar">
+
+<button onclick="window.print()">🖨 Print</button>
+<button onclick="downloadPDF()">💾 Download PDF</button>
+<button onclick="history.back()">⬅ Back</button>
+
+</div>
+
+<div class="tc-paper">
+
+<div class="certificate-header">
+    <img src="images/header-banner.jpeg" alt="RAAK College Header">
+</div>
+
+<hr>
+
+<div class="top-row">
+
+<p><strong>No :</strong> <span id="pCertificateNo"></span></p>
+
+<p><strong>Date :</strong> <span id="pIssueDate"></span></p>
+
+</div>
+
+<div class="tc-title">
+    BONAFIDE CERTIFICATE
+</div>
+
+<div class="bonafide-body">
+
+<p>
+This is to certify that <strong><span id="pName"></span></strong>,
+S/o / D/o <strong><span id="pFather"></span></strong>,
+is a Bonafide Student of <strong>RAAK Arts & Science College</strong>
+and is studying <strong><span id="pYear"></span> <span id="pCourse"></span></strong>
+during the Academic Year <strong><span id="pAcademicYear"></span></strong>.
+</p>
+
+<p>
+This certificate is issued to the student on his / her request for the purpose of
+<strong><span id="pPurpose"></span></strong>.
+</p>
+<div class="bonafide-footer">
+    <strong>Principal</strong>
+    </div>
+
+</div>
+</div>
+
+</div>
+<script>
+
+document.getElementById("pCertificateNo").textContent =
+localStorage.getItem("certificateNo") || "";
+
+const date = localStorage.getItem("issueDate");
+
+if(date){
+    document.getElementById("pIssueDate").textContent =
+    new Date(date).toLocaleDateString("en-GB");
+}
+
+document.getElementById("pName").textContent =
+localStorage.getItem("studentName") || "";
+
+document.getElementById("pFather").textContent =
+localStorage.getItem("fatherName") || "";
+
+document.getElementById("pCourse").textContent =
+localStorage.getItem("course") || "";
+
+document.getElementById("pYear").textContent =
+localStorage.getItem("year") || "";
+
+document.getElementById("pAcademicYear").textContent =
+localStorage.getItem("academicYear") || "";
+
+document.getElementById("pPurpose").textContent =
+localStorage.getItem("purpose") || "";
+
+</script>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+async function downloadPDF() {
+
+    const { jsPDF } = window.jspdf;
+
+    const element = document.querySelector(".tc-paper");
+
+    const canvas = await html2canvas(element, {
+        scale: 2
+    });
+
+    const imgData = canvas.toDataURL("image/png");
+
+    const pdf = new jsPDF("p", "mm", "a4");
+
+    const width = 210;
+    const height = canvas.height * width / canvas.width;
+
+    pdf.addImage(imgData, "PNG", 0, 0, width, height);
+
+    pdf.save("Bonafide_Certificate.pdf");
+}
+</script>
+
+</body>
+
+</html>

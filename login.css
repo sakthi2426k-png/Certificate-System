@@ -1,0 +1,390 @@
+.login-body{
+
+margin:0;
+
+padding:0;
+
+font-family:Poppins,sans-serif;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+background:
+linear-gradient(rgba(8,18,40,.60),rgba(8,18,40,.60)),
+url("images/college-bg.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+background-attachment:fixed;
+
+overflow:hidden;
+
+}
+
+.login-body::before{
+
+content:"";
+
+position:fixed;
+
+width:420px;
+
+height:420px;
+
+background:#38bdf8;
+
+opacity:.18;
+
+filter:blur(120px);
+
+border-radius:50%;
+
+top:-150px;
+
+left:-120px;
+
+animation:float1 8s infinite alternate;
+
+}
+
+.login-body::after{
+
+content:"";
+
+position:fixed;
+
+width:380px;
+
+height:380px;
+
+background:#7c3aed;
+
+opacity:.18;
+
+filter:blur(120px);
+
+border-radius:50%;
+
+right:-120px;
+
+bottom:-120px;
+
+animation:float2 10s infinite alternate;
+
+}
+
+@keyframes float1{
+
+100%{
+
+transform:translateY(80px);
+
+}
+
+}
+
+@keyframes float2{
+
+100%{
+
+transform:translateY(-80px);
+
+}
+
+}
+
+.login-box{
+
+width:420px;
+
+padding:45px;
+
+text-align:center;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(25px);
+
+-webkit-backdrop-filter:blur(25px);
+
+border:1px solid rgba(255,255,255,.20);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.30),
+
+inset 0 1px rgba(255,255,255,.25);
+
+}
+
+.login-logo{
+    width:90px;
+    height:90px;
+    object-fit:contain;
+    margin-bottom:15px;
+    border-radius:50%;
+    background:#fff;
+    padding:6px;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+}
+
+.login-box h1{
+    margin:10px 0 5px;
+    font-size:52px;
+    color:#ffffff;
+    text-shadow:0 5px 20px rgba(0,0,0,.35);
+}
+
+.login-box h2{
+    margin:0;
+    color:#ffffff;
+    font-size:26px;
+    font-weight:600;
+}
+
+.login-box p{
+    color:#e5e7eb;
+    margin:12px 0 25px;
+    font-size:15px;
+}
+
+.login-box input{
+
+width:100%;
+
+padding:15px 18px;
+
+margin:12px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:14px;
+
+font-size:16px;
+
+background:rgba(255,255,255,.15);
+
+color:#fff;
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,.20);
+
+transition:.35s;
+
+}
+
+.login-box input::placeholder{
+
+color:#f1f5f9;
+
+}
+
+.login-box input:focus{
+
+border-color:#38bdf8;
+
+box-shadow:0 0 15px rgba(56,189,248,.35);
+
+background:rgba(255,255,255,.22);
+
+}
+
+.login-box button{
+
+width:100%;
+
+padding:15px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:17px;
+
+font-weight:700;
+
+cursor:pointer;
+
+color:#fff;
+
+background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+transition:.35s;
+
+box-shadow:0 12px 30px rgba(37,99,235,.35);
+
+}
+
+.login-box button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 18px 40px rgba(37,99,235,.45);
+
+}
+
+#loginError{
+
+font-size:14px;
+
+font-weight:600;
+
+margin-top:15px;
+
+}
+
+.login-box{
+    animation:loginFade .8s ease;
+}
+
+@keyframes loginFade{
+
+from{
+    opacity:0;
+    transform:translateY(40px) scale(.95);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+}
+
+}
+
+.login-box::before{
+
+content:"";
+
+position:absolute;
+
+top:-120%;
+
+left:-120%;
+
+width:250%;
+
+height:250%;
+
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,.30),
+transparent);
+
+transform:rotate(25deg);
+
+transition:1.3s;
+
+pointer-events:none;
+
+}
+
+.login-box:hover::before{
+
+left:120%;
+
+}
+
+
+.login-box:hover{
+
+transform:translateY(-6px);
+
+transition:.4s;
+
+}
+
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2563eb;
+
+border-radius:20px;
+
+}
+
+@media(max-width:768px){
+
+.login-box{
+
+width:92%;
+
+padding:35px 25px;
+
+border-radius:22px;
+
+}
+
+.login-logo{
+    position:relative;
+    overflow: hidden;
+
+width:75px;
+
+height:75px;
+
+}
+
+.login-box h1{
+
+font-size:42px;
+
+}
+
+.login-box h2{
+
+font-size:22px;
+
+}
+
+.login-box input{
+
+padding:14px;
+
+font-size:15px;
+
+}
+
+.login-box button{
+
+padding:14px;
+
+font-size:16px;
+
+}
+
+}
+.raak-font-login{
+    font-family:"RaakFont";
+    src:url("fonts/RAAKFont.ttf.ttf");
+    font-weight:normal;
+    font-style: normal;
+}
+@font-face{
+    font-family:"RaakFont";
+    src:url("fonts/RAAKFont.ttf.ttf");
+    font-weight:normal;
+    font-style: normal;
+}

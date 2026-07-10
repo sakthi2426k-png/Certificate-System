@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Completion Certificate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+    <img src="images/logo.png" alt="Logo">
+
+    <div>
+        <h2>RAAK Arts & Science College</h2>
+        <p>Certificate Management System</p>
+    </div>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="certificates.html">Certificates</a>
+    <a href="developer.html">Developer</a>
+</nav>
+
+</header>
+
+<section class="form-container">
+
+<h1>Course Completion Certificate Form</h1>
+
+<form>
+
+<h2>Student Details</h2>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>Certificate No.</label>
+<input type="text" id="certificateNo">
+</div>
+
+<div class="form-group">
+<label>Date</label>
+<input type="date" id="issueDate">
+</div>
+
+<div class="form-group">
+<label>Student Name</label>
+<input type="text" id="studentName">
+</div>
+
+<div class="form-group">
+<label>Father's Name</label>
+<input type="text" id="fatherName">
+</div>
+
+<div class="form-group">
+<label>Gender</label>
+<select id="gender">
+<option>Male</option>
+<option>Female</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Course</label>
+<input type="text" id="course">
+</div>
+
+<div class="form-group">
+<label>Academic Year</label>
+<input type="text" id="academicYear" placeholder="2024-2027">
+</div>
+
+<div class="form-group">
+<label>Date of Completion</label>
+<input type="date" id="completionDate">
+</div>
+
+<div class="form-group">
+<label>Result</label>
+<select id="result">
+<option>Passed</option>
+<option>First Class</option>
+<option>Distinction</option>
+</select>
+</div>
+
+</div>
+
+<br>
+
+<button type="button" onclick="generateCourseCertificate()">
+Generate Certificate
+</button>
+
+<button type="reset">
+Reset
+</button>
+
+</form>
+
+</section>
+
+<script src="course.js"></script>
+
+</body>
+</html>
