@@ -23,7 +23,7 @@
 
 <hr>
 <div class="ll">
-  <b> Contact:0413-2660660 / 2666760 / 99438 59915--Email:raakartscollege@gmail.com</b>
+  <b> Contact:0413-2660660 / 9585558274--Email:raakartscollege@gmail.com</b>
 </div>
 
 <div class="tc-title">
@@ -38,78 +38,93 @@
 
 <div class="field-row">
     <div class="label">1. Name of the Student (In Block Letters)</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pName"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">2. Date of Birth (as per School Records)</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pDob"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">3. Father's Name</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pFather"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">4. Mother's Name</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pMother"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">5. Gender</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pGender"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">6. Nationality & Religion</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pNationalityReligion"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">7. Community & Caste</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pCommunityCaste"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">8. Date of Admission</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pAdmissionDate"></span></div>
 </div>
 
 <div class="field-row">
-    <div class="label">9. Course studied at the time of Leaving</div>
+    <div class="label">9. Course Studied at the Time of Leaving</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pCourse"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">10. Academic Year</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pYear"></span></div>
 </div>
+
 <div class="field-row">
     <div class="label">11. Identification Mark 1</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pMark1"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">12. Identification Mark 2</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pMark2"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">13. Date of Leaving College</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pLeftDate"></span></div>
 </div>
 
 <div class="field-row">
-    <div class="label">14. the student's Conduct & Character</div>
+    <div class="label">14. Student's Conduct & Character</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pConduct"></span></div>
 </div>
 
 <div class="field-row">
     <div class="label">15. Reason for Leaving</div>
+    <div class="colon">:</div>
     <div class="value"><span id="pReason"></span></div>
 </div>
-
 
 <div class="tc-footer">
 
@@ -161,26 +176,45 @@ async function downloadPDF(){
 </script>
 </body>
 <script>
+function formatDate(dateString) {
+    if (!dateString) return "";
+
+    const parts = dateString.split("-");
+
+    if (parts.length !== 3) return dateString;
+
+    return `${parts[2]}-${parts[1]}-${parts[0]}`;
+}
+
 document.getElementById("pSerial").textContent = localStorage.getItem("serialNumber") || "";
 document.getElementById("pAdmission").textContent = localStorage.getItem("admissionNumber") || "";
 document.getElementById("pName").textContent = localStorage.getItem("studentName") || "";
-document.getElementById("pDob").textContent = localStorage.getItem("dob") || "";
+
+document.getElementById("pDob").textContent =
+formatDate(localStorage.getItem("dob"));
+
 document.getElementById("pFather").textContent = localStorage.getItem("fatherName") || "";
 document.getElementById("pMother").textContent = localStorage.getItem("motherName") || "";
 document.getElementById("pGender").textContent = localStorage.getItem("gender") || "";
 document.getElementById("pNationalityReligion").textContent = localStorage.getItem("nationalityReligion") || "";
 document.getElementById("pCommunityCaste").textContent = localStorage.getItem("communityCaste") || "";
-document.getElementById("pAdmissionDate").textContent = localStorage.getItem("dateOfAdmission") || "";
+
+document.getElementById("pAdmissionDate").textContent =
+formatDate(localStorage.getItem("dateOfAdmission"));
+
 document.getElementById("pCourse").textContent = localStorage.getItem("course") || "";
 document.getElementById("pYear").textContent = localStorage.getItem("academicYear") || "";
-document.getElementById("pLeftDate").textContent = localStorage.getItem("dateLeftCollege") || "";
+
+document.getElementById("pLeftDate").textContent =
+formatDate(localStorage.getItem("dateLeftCollege"));
+
 document.getElementById("pConduct").textContent = localStorage.getItem("conduct") || "";
 document.getElementById("pReason").textContent = localStorage.getItem("reasonForLeaving") || "";
 document.getElementById("pMark1").textContent = localStorage.getItem("identificationMark1") || "";
 document.getElementById("pMark2").textContent = localStorage.getItem("identificationMark2") || "";
-const today = new Date();
 
-document.getElementById("pIssueDate").innerHTML =
+const today = new Date();
+document.getElementById("pIssueDate").textContent =
 today.toLocaleDateString("en-GB");
 </script>
 </html>

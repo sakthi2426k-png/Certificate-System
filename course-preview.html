@@ -12,6 +12,7 @@
 
 <div class="toolbar">
     <button onclick="window.print()">🖨 Print</button>
+    <button onclick="downloadPDF()">💾 Download PDF</button>
     <button onclick="history.back()">⬅ Back</button>
 </div>
 
@@ -94,6 +95,30 @@ document.getElementById("pResult").textContent =
 localStorage.getItem("result") || "";
 
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+async function downloadPDF() {
 
+    const { jsPDF } = window.jspdf;
+
+    const element = document.querySelector(".tc-paper");
+
+    const canvas = await html2canvas(element, {
+        scale: 2
+    });
+
+    const imgData = canvas.toDataURL("image/png");
+
+    const pdf = new jsPDF("p", "mm", "a4");
+
+    const width = 210;
+    const height = canvas.height * width / canvas.width;
+
+    pdf.addImage(imgData, "PNG", 0, 0, width, height);
+
+    pdf.save("Course_Completion_Certificate.pdf");
+}
+</script>
 </body>
 </html>

@@ -355,6 +355,7 @@ background:#0d47a1;
 .tc-paper{
     width:210mm;
     min-height:297mm;
+    height:auto;
     margin:10mm auto;
     padding:15mm;
     background:#fff;
@@ -639,16 +640,7 @@ body{
     font-size:18px;
 }
 
-.label{
-    width:50%;
-    font-weight:bold;
-}
 
-.value{
-    width:50%;
-    border-bottom:1px solid black;
-    padding-left:10px;
-}
 .tc-footer{
     display:flex;
     justify-content:space-between;
@@ -660,27 +652,8 @@ body{
 .tc-footer strong{
     font-size:20px;
 }
-.field-row{
-    display:flex;
-    align-items:flex-start;
-    margin:8px 0;
-    line-height:1.5;
-}
 
-.label{
-    width:48%;
-    font-size:17px;
-    font-weight:bold;
-}
 
-.value{
-    flex: 1;
-    width:52%;
-    border-bottom:1px solid #000;
-    padding-left:8px;
-    min-height:24px;
-    font-size:17px;
-}
 @media print{
 
 @page{
@@ -708,7 +681,7 @@ nav,
     padding:12mm;
     border: 3px double #000;
     box-sizing:border-box;
-    overflow:hidden;
+    overflow:visible;
     box-shadow:0 0 15px
 rgba(0,0,0,0.2);   
 }
@@ -830,6 +803,28 @@ rgba(0,0,0,0.2);
 
 .bonafide-footer strong{
     font-size:22px;
+}
+.bonafide-footer{
+    margin-top:120px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+}
+
+.college-seal{
+    width:180px;
+    height:100px;   /* Empty space for seal */
+}
+
+.principal-sign{
+    width:180px;
+    text-align:center;
+}
+
+.sign-line{
+    border-top:1px solid #000;
+    width:180px;
+    margin:0 auto 10px;
 }
 
 @media print{
@@ -1046,7 +1041,7 @@ color:white;
     display:flex;
     justify-content:space-between;
     align-items:flex-end;
-    margin-top:50px;
+    margin-top:20px;
 }
 
 .candidate-sign{
@@ -1066,11 +1061,75 @@ color:white;
 }
 .principal-sign{
     position:relative;
-    top:-60px;
+    top:7px;
 }
 .ll{
     text-align:center;
     margin-top:20px;
     font-size:14px;
     color:#555;
+}
+
+
+.colon{
+    text-align:center;
+    font-weight:bold;
+    font-size:18px;
+}
+.field-row{
+    display:grid;
+    grid-template-columns:48% 2% 50%;
+    align-items:center;
+    margin:8px 0;
+}
+
+.label{
+    font-size:17px;
+    font-weight:bold;
+    line-height:1.4;
+}
+
+.colon{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.value{
+    border-bottom:1px solid #000;
+    min-height:24px;
+    padding-left:8px;
+    font-size:17px;
+    line-height:1.4;
+}
+.bonafide-footer{
+    margin-top:120px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    padding:0 60px;
+}
+
+.seal-box{
+    width:220px;
+    text-align:center;
+}
+
+.seal-circle{
+    width:90px;
+    height:90px;
+    border:2px dashed #f6f4f4;   /* Remove this after principal starts using the seal */
+    border-radius:50%;
+    margin:0 auto 12px;
+}
+
+.principal-box{
+    width:220px;
+    text-align:center;
+}
+
+.sign-line{
+    width:180px;
+    border-top:1px solid #000;
+    margin:0 auto 10px;
 }
