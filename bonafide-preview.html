@@ -81,9 +81,17 @@ localStorage.getItem("certificateNo") || "";
 
 const date = localStorage.getItem("issueDate");
 
-if(date){
-    document.getElementById("pIssueDate").textContent =
-    new Date(date).toLocaleDateString("en-GB");
+if (date) {
+    const parts = date.split("-");
+
+    if (parts.length === 3) {
+        const year = parts[0];
+        const month = parts[1];
+        const day = parts[2];
+
+        document.getElementById("pIssueDate").textContent =
+            `${day}/${month}/${year}`;
+    }
 }
 
 document.getElementById("pName").textContent =

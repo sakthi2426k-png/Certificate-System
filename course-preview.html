@@ -67,11 +67,28 @@ This certificate is issued on the request of the student for official purposes.
 document.getElementById("pCertificateNo").textContent =
 localStorage.getItem("certificateNo") || "";
 
+
+/* =========================
+   ISSUE DATE - DD/MM/YYYY
+   ========================= */
+
 const issueDate = localStorage.getItem("issueDate");
+
 if (issueDate) {
-    document.getElementById("pIssueDate").textContent =
-        new Date(issueDate).toLocaleDateString("en-GB");
+
+    const parts = issueDate.split("-");
+
+    if (parts.length === 3) {
+
+        const year = parts[0];
+        const month = parts[1];
+        const day = parts[2];
+
+        document.getElementById("pIssueDate").textContent =
+            `${day}/${month}/${year}`;
+    }
 }
+
 
 document.getElementById("pName").textContent =
 localStorage.getItem("studentName") || "";
@@ -85,11 +102,28 @@ localStorage.getItem("course") || "";
 document.getElementById("pAcademicYear").textContent =
 localStorage.getItem("academicYear") || "";
 
+
+/* =========================
+   COMPLETION DATE - DD/MM/YYYY
+   ========================= */
+
 const completionDate = localStorage.getItem("completionDate");
+
 if (completionDate) {
-    document.getElementById("pCompletionDate").textContent =
-        new Date(completionDate).toLocaleDateString("en-GB");
+
+    const parts = completionDate.split("-");
+
+    if (parts.length === 3) {
+
+        const year = parts[0];
+        const month = parts[1];
+        const day = parts[2];
+
+        document.getElementById("pCompletionDate").textContent =
+            `${day}/${month}/${year}`;
+    }
 }
+
 
 document.getElementById("pResult").textContent =
 localStorage.getItem("result") || "";
